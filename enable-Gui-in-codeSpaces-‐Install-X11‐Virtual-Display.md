@@ -7,6 +7,11 @@ Use x11 forwarding.
 +On the codespaces, ssh X11 forwarding is enabled by default. 
 
 +Just make sure to install xauth package, 
+```
+sudo apt-get update
+
+sudo apt-get install xauth
+```
 
 +then connect to codespaces use gh cs ssh -- -X.
 
